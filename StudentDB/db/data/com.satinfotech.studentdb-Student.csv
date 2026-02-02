@@ -1,0 +1,3 @@
+student_id,gender,first_name,last_name,email_id,pan_number,dob,course_code
+ST101,F,Teju,Nayeni,teju@gmail.com,CVBNM0987F,2003-01-09,CSE
+ST001,M,Phanindhra,Kanta,phani18@gmail.com,CSDFK0987D,2000-10-12,ECE
